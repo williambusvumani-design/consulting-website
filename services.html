@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cmamba Consulting - Services</title>
+  <style>
+    /* Base and reset */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      background-color: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+    /* Header */
+    header {
+      background-color: #004080;
+      padding: 20px 40px;
+    }
+    .header-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: nowrap;
+    }
+    .logo {
+      height: 60px;
+      width: auto;
+    }
+    nav ul.nav-menu {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+      margin: 0;
+      padding: 0;
+    }
+    nav ul.nav-menu li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 16px;
+      padding: 5px 10px;
+      transition: color 0.3s ease, border-bottom 0.3s ease;
+      border-bottom: 2px solid transparent;
+    }
+    nav ul.nav-menu li a:hover,
+    nav ul.nav-menu li a:focus {
+      border-bottom-color: white;
+      color: #cce6ff;
+      outline: none;
+    }
+
+    /* Banner */
+    .banner {
+      width: 100%;
+      height: 340px;
+      background-image: url('banner.jpg');
+      /* Replace with your own: background-image: url('images/services-banner.jpg'); */
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      color: white;
+      text-align: center;
+    }
+    .banner::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background-color: rgba(0, 64, 128, 0.6);
+      z-index: 1;
+    }
+    .banner-content {
+      position: relative;
+      z-index: 2;
+      max-width: 800px;
+      padding: 20px;
+    }
+    .banner h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+      line-height: 1.1;
+    }
+    .banner p {
+      font-size: 1.25em;
+      margin-bottom: 0;
+    }
+
+    /* Page title (hide, as banner provides it) */
+    .page-title {
+      max-width: 1200px;
+      margin: 40px auto 30px;
+      padding: 0 20px;
+      text-align: center;
+      display: none;
+    }
+    .page-title h1 {
+      color: #004080;
+      font-size: 2.5em;
+    }
+
+    /* Services content */
+    .services-summary {
+      max-width: 900px;
+      margin: 0 auto 50px;
+      padding: 0 20px;
+      font-size: 1.1em;
+      color: #444;
+      line-height: 1.6;
+      text-align: center;
+    }
+    /* Service section containers */
+    .service-section {
+      max-width: 900px;
+      margin: 0 auto 50px;
+      padding: 0 20px;
+    }
+    .service-section h2 {
+      color: #004080;
+      margin-bottom: 20px;
+      font-size: 1.8em;
+      border-bottom: 3px solid #004080;
+      padding-bottom: 8px;
+    }
+    .service-section ul {
+      list-style-type: disc;
+      margin-left: 20px;
+      color: #555;
+      font-size: 1em;
+    }
+    .service-section ul li {
+      margin-bottom: 10px;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 60px;
+    }
+
+    /* Responsive tweaks */
+    @media(max-width: 768px) {
+      nav ul.nav-menu {
+        flex-direction: column;
+        gap: 15px;
+        width: 100%;
+      }
+      nav ul.nav-menu li a {
+        padding: 10px 0;
+        font-size: 18px;
+      }
+      .banner {
+        height: 180px;
+      }
+      .banner h1 {
+        font-size: 1.3em;
+      }
+      .services-summary,
+      .service-section {
+        max-width: 95%;
+        margin: 20px auto;
+        padding: 0 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-content">
+      <img src="logo.png" alt="Cmamba Consulting Logo" class="logo" />
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html" aria-current="page">Services</a></li>
+          <li><a href="Fleet Services.html">Fleet Services</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Banner Section -->
+  <section class="banner">
+    <div class="banner-content">
+      <h1>Our Services</h1>
+      <p>
+        Expert solutions in business, engineering, and accounting—tailored to help your business excel.
+      </p>
+    </div>
+  </section>
+
+  <section class="page-title">
+    <h1>Our Services</h1>
+  </section>
+
+  <section class="services-summary">
+    <p>
+      At Cmamba, we provide expert consulting solutions tailored to help your business excel across multiple disciplines. Our consulting services span business strategy, engineering innovation, and accounting expertise—designed to optimize your operations, solve complex challenges, and drive sustainable growth.
+    </p>
+  </section>
+
+  <section class="service-section" aria-labelledby="business-consulting">
+    <h2 id="business-consulting">Business Consulting</h2>
+    <p>We help you define strategic directions, streamline operations, and unlock new growth opportunities. Our business consulting services include:</p>
+    <ul>
+      <li><strong>Strategy:</strong> Focused on corporate strategy, market entry, growth plans, competitive analysis and long-term vision.</li>
+      <li><strong>Operations:</strong> Improving operational efficiency, process optimization, cost reduction, and quality management.</li>
+      <li><strong>Financial:</strong> Including financial planning, budgeting, risk management, mergers & acquisitions advisory, and capital structuring.</li>
+      <li><strong>Supply Chain Management:</strong> Developing strategies that make supply chains more resilient, cost-effective, sustainable, agile, and aligned with business goals. This often involves redesigning supply chain networks from linear to circular and autonomous models to adapt to disruption and future demands</li>
+      <li><strong>Marketing:</strong> Brand strategy, customer insights, digital marketing, sales strategies, and market research.</li>
+      <li><strong>Information Technology (IT):</strong> IT strategy, systems integration, software implementation, cybersecurity, and digital transformation.</li>
+      <li><strong>Innovation and Product Development:</strong> Design thinking, product lifecycle management, R&D strategy, and innovation processes.</li>
+      <li><strong>Customer Experience and Service Excellence:</strong> Improving customer journey, service design, loyalty programs, and satisfaction measurement.</li>
+      <li><strong>Digital and Data Analytics:</strong> Leveraging big data, AI, machine learning, business intelligence, and predictive analytics.</li>
+    </ul>
+  </section>
+
+  <section class="service-section" aria-labelledby="engineering-consulting">
+    <h2 id="engineering-consulting">Engineering Consulting</h2>
+    <p>Our engineering consultants provide innovative solutions to tackle technical challenges, improve product development, and ensure regulatory compliance:</p>
+    <ul>
+      <li><strong>Electrical Engineering:</strong> Design, installation, and maintenance of electrical systems, power generation and distribution, electronics, and control systems.</li>
+      <li><strong>Civil Engineering:</strong> Design, planning, and oversight of infrastructure projects such as roads, bridges, dams, airports, and public works.</li>
+      <li><strong>Structural Engineering:</strong> Analysis and design of buildings and structures to ensure safety, stability, and compliance with codes.</li>
+      <li><strong>Mechanical Engineering:</strong> Design, development, and testing of mechanical systems, machinery, HVAC, and manufacturing equipment.</li>
+      <li><strong>Project Management and Planning:</strong> Coordinating engineering projects from feasibility studies through design, procurement, construction, and commissioning.</li>
+      <li><strong>Energy Engineering:</strong> Design and implementation of energy systems including renewable energy technologies, power plants, and energy efficiency solutions.</li>
+      <li><strong>Materials Engineering:</strong> Selection and testing of materials, failure analysis, and development of new material technologies.</li>
+      <li><strong>Health and Safety Engineering:</strong> Advising on compliance, risk assessments, and design modifications to enhance safety in engineering projects.</li>
+    </ul>
+  </section>
+
+  <section class="service-section" aria-labelledby="accounting-consulting">
+    <h2 id="accounting-consulting">Accounting Consulting</h2>
+    <p>Building financial frameworks that support your business's health and compliance:</p>
+    <ul>
+      <li><strong>Financial Reporting and Analysis:</strong> Preparation and interpretation of financial statements, ensuring compliance with accounting standards such as IFRS, and providing insights into financial health.</li>
+      <li><strong>Audit and Assurance:</strong> Supporting internal and external audits, improving audit readiness, risk assessments, and ensuring controls are effective.</li>
+      <li><strong>Regulatory Compliance and Governance:</strong> Advising on adherence to tax laws, financial regulations, Sarbanes-Oxley (SOX), and other frameworks to minimize risk and maintain good corporate governance.</li>
+      <li><strong>Financial Planning and Forecasting:</strong> Helping businesses forecast cash flow, revenue, expenses and profitability, creating models for budgeting and strategic decision-making.</li>
+      <li><strong>Accounting Process Improvement and System Implementation:</strong> Evaluating and streamlining accounting workflows and implementing ERP or financial software systems to enhance efficiency and accuracy.</li>
+      <li><strong>Tax Accounting and Planning:</strong> Providing tax strategy, filing, and consulting on minimizing tax liabilities in compliance with laws.</li>
+      <li><strong>Forensic Accounting and Fraud Investigation:</strong> Detection and investigation of financial fraud, forensic audits, dispute resolution, and litigation support.</li>
+      <li><strong>Mergers and Acquisitions Accounting Advisory:</strong> Due diligence, financial reporting, and integration accounting advice during mergers, acquisitions, or other transactions.</li>
+      <li><strong>Management Accounting and Internal Controls:</strong> Implementing controls, management reporting, KPI development, and supporting internal governance processes.</li>
+      <li><strong>Outsourcing and Flexible Resourcing:</strong> Providing outsourced accounting functions or interim accounting leadership to clients.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Cmamba Consulting. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

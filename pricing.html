@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pricing | Consulting Services</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f8f8f8;
+      color: #111;
+    }
+
+    /* Header */
+    header {
+      background: #004080;
+      padding: 20px 40px;
+    }
+
+    .header-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      height: 60px;
+      width: auto;
+    }
+
+    .nav-menu {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+      padding: 0;
+    }
+
+    .nav-menu li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 16px;
+    }
+
+    .nav-menu li a:hover {
+      border-bottom: 2px solid white;
+    }
+
+    /* Banner */
+    .banner {
+      position: relative;
+      width: 100%;
+      height: 300px;
+      overflow: hidden;
+    }
+
+    .banner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .banner-text {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: white;
+      font-size: 36px;
+      font-weight: bold;
+      background-color: rgba(0, 0, 0, 0.4);
+      padding: 20px 40px;
+      border-radius: 10px;
+    }
+
+    /* Pricing Cards */
+    h2 {
+      text-align: center;
+      margin: 40px 0 20px;
+      font-size: 32px;
+      color: #001a3f;
+    }
+
+    .pricing-section {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      margin: 0 auto;
+      padding: 20px;
+      max-width: 1200px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+      padding: 30px;
+      width: 300px;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+    }
+
+    .price {
+      font-size: 36px;
+      font-weight: bold;
+      color: #001a3f;
+      margin: 20px 0;
+    }
+
+    .most-popular {
+      color: #004080;
+      font-weight: bold;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    ul {
+      list-style-type: none;
+      padding: 0;
+      text-align: left;
+    }
+
+    ul li {
+      margin-bottom: 10px;
+    }
+
+    hr {
+      margin: 20px 0;
+      border: none;
+      height: 1px;
+      background: #ccc;
+    }
+
+    .pricing-section {
+  background: #f5f7fa;
+  padding: 3rem 1rem;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  color: #001a3f;
+  margin-bottom: 2rem;
+}
+
+.pricing-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.pricing-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  padding: 2rem;
+  width: 300px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.pricing-card:hover {
+  transform: translateY(-5px);
+}
+
+.pricing-title {
+  font-size: 1.5rem;
+  color: #001a3f;
+  margin-bottom: 0.5rem;
+}
+
+.pricing-price {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.pricing-features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem 0;
+}
+
+.pricing-features li {
+  margin-bottom: 0.5rem;
+  color: #555;
+}
+
+.pricing-button {
+  background: #007bff;
+  color: white;
+  padding: 0.7rem 1.5rem;
+  border-radius: 30px;
+  text-decoration: none;
+  display: inline-block;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.pricing-button:hover {
+  background: #0056b3;
+}
+
+    /* Footer */
+    footer {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    @media screen and (max-width: 768px) {
+      .header-content {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .nav-menu {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        margin-top: 10px;
+      }
+
+      .pricing-section {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .card {
+        width: 90%;
+      }
+
+      .banner-text {
+        font-size: 24px;
+        padding: 15px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="header-content">
+      <img src="logo.png" alt="Logo" class="logo" />
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="Fleet Services.html">Fleet Services</a></li>
+        <li><a href="pricing.html" aria-current="page">Pricing</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Banner -->
+  <section class="banner">
+    <img src="banner.jpg" alt="Pricing Banner" />
+    <div class="banner-text">Our Pricing Packages</div>
+  </section>
+
+  <!-- Monthly Accounting Packages -->
+  <h2>MONTHLY ACCOUNTING PACKAGES</h2>
+  <section class="pricing-section">
+    <div class="card">
+      <div class="price">R2550<br><small>Month</small></div>
+      <h3>Startup Monthly Package</h3>
+      <hr />
+      <ul>
+        <li>Up to 3 employees, not VAT registered</li>
+        <li>Dedicated Accountant</li>
+        <li>Bookkeeping and Accounting</li>
+        <li>SARS and CIPC Compliance</li>
+        <li>Annual Financial Statements</li>
+        <li>Quarterly and Annual Reporting</li>
+        <li>Up to 75 transactions per month</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="price">R3650<br><small>Month</small></div>
+      <h3>Basic Monthly Package</h3>
+      <div class="most-popular">MOST POPULAR</div>
+      <hr />
+      <ul>
+        <li>Up to 10 employees, VAT registered</li>
+        <li>Dedicated Accountant</li>
+        <li>Bookkeeping and Accounting</li>
+        <li>SARS and CIPC Compliance</li>
+        <li>Annual Financial Statements</li>
+        <li>Monthly, Quarterly and Annual Reporting</li>
+        <li>Up to 150 transactions per month</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="price">R5150<br><small>Month</small></div>
+      <h3>Premium Monthly Package</h3>
+      <hr />
+      <ul>
+        <li>Up to 20 employees, VAT registered</li>
+        <li>Dedicated Accountant</li>
+        <li>Bookkeeping and Accounting</li>
+        <li>SARS and CIPC Compliance</li>
+        <li>Annual Financial Statements</li>
+        <li>Monthly, Quarterly and Annual Reporting</li>
+        <li>Up to 300 transactions per month</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Personal Tax -->
+  <h2>PERSONAL TAX FILING</h2>
+  <section class="pricing-section">
+    <div class="card">
+      <h3>BASIC RETURN</h3>
+      <div class="price">R450</div>
+      <hr />
+      <ul>
+        <li>Basic salary only</li>
+        <li>No medical aid, retirement, or other income</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>SIMPLE RETURN</h3>
+      <div class="most-popular">MOST POPULAR</div>
+      <div class="price">R650</div>
+      <hr />
+      <ul>
+        <li>Salary + medical aid, investments, donations</li>
+        <li>Capital gains and/or retirement</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>COMPREHENSIVE RETURN</h3>
+      <div class="price">R950</div>
+      <hr />
+      <ul>
+        <li>Commission, contractors, rental, foreign income</li>
+        <li>Independent contractors, sole prop</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Company Tax -->
+  <h2>COMPANY TAX FILING</h2>
+  <section class="pricing-section">
+    <div class="card">
+      <h3>MICRO BUSINESS</h3>
+      <div class="price">R850</div>
+      <hr />
+      <ul>
+        <li>ITR14 return</li>
+        <li>Turnover under R1 million</li>
+        <li>Registered with CIPC</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>SMALL BUSINESS</h3>
+      <div class="most-popular">MOST POPULAR</div>
+      <div class="price">R2750</div>
+      <hr />
+      <ul>
+        <li>ITR14 return</li>
+        <li>Turnover R1m – R14m</li>
+        <li>Registered with CIPC</li>
+      </ul>
+    </div>
+  </section>
+
+<!-- Fleet Services Pricing Section -->
+<section class="pricing-section">
+  <h2 class="section-title">FLEET SERVICES</h2>
+  <div class="pricing-grid">
+    
+    <div class="pricing-card">
+      <h3 class="pricing-title">GRADE A VEHICLES</h3>
+      <p class="pricing-price">R90,000</p>
+      <ul class="pricing-features">
+        <li>Higher-end vehicles</li>
+        <li>Excellent reliability</li>
+        <li>Strong maintenance history</li>
+      </ul>
+      <a href="contact.html" class="pricing-button">Enquire Now</a>
+    </div>
+
+    <div class="pricing-card">
+      <h3 class="pricing-title">GRADE B VEHICLES</h3>
+      <p class="pricing-price">R75,000</p>
+      <ul class="pricing-features">
+        <li>Mid-range performance</li>
+        <li>Lower operating costs</li>
+        <li>Balanced comfort & value</li>
+      </ul>
+      <a href="contact.html" class="pricing-button">Enquire Now</a>
+    </div>
+
+    <div class="pricing-card">
+      <h3 class="pricing-title">GRADE C VEHICLES</h3>
+      <p class="pricing-price">R60,000</p>
+      <ul class="pricing-features">
+        <li>Budget-friendly entry option</li>
+        <li>Ideal for new Uber/Bolt drivers</li>
+        <li>Low maintenance costs</li>
+      </ul>
+      <a href="contact.html" class="pricing-button">Enquire Now</a>
+    </div>
+
+  </div>
+</section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Cmamba Consulting. All rights reserved.</p>
+  </footer>
+</body>
+</html>

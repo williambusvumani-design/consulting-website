@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cmamba Consulting - Test Page</title>
+  <style>
+    /* ============================
+       Header styles
+       ============================ */
+    .header-content {
+      display: flex !important;
+      flex-direction: row !important;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: nowrap;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+      background-color: #004080;
+    }
+
+    .logo {
+      height: 60px;
+      width: auto;
+    }
+
+    .nav-menu {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-menu li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 16px;
+      padding: 5px 10px;
+      transition: color 0.3s ease, border-bottom 0.3s ease;
+      border-bottom: 2px solid transparent;
+    }
+
+    .nav-menu li a:hover,
+    .nav-menu li a:focus {
+      border-bottom-color: white;
+      color: #cce6ff;
+      outline: none;
+    }
+
+    /* ============================
+       Banner styles
+       ============================ */
+    .banner {
+      width: 100%;
+      height: 400px; /* adjust as needed */
+      background-image: url('banner.jpg');
+      /* Replace above URL with your actual banner image path */
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      color: white;
+      text-align: center;
+    }
+
+    .banner::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background-color: rgba(0, 64, 128, 0.6); /* blue semi-transparent overlay */
+      z-index: 1;
+    }
+
+    .banner-content {
+      position: relative;
+      z-index: 2; /* above overlay */
+      max-width: 800px;
+      padding: 20px;
+    }
+
+    .banner h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+      line-height: 1.1;
+    }
+
+    .banner p {
+      font-size: 1.3em;
+      margin-bottom: 20px;
+    }
+
+    .banner-button {
+      display: inline-block;
+      padding: 15px 35px;
+      background-color: #004080;
+      color: white;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: background-color 0.3s ease;
+    }
+
+    .banner-button:hover,
+    .banner-button:focus {
+      background-color: #003060;
+      outline: none;
+    }
+
+    /* ============================
+       Consulting Categories (cards) styles
+       ============================ */
+    .consulting-categories {
+      max-width: 1200px;
+      margin: 40px auto 60px;
+      padding: 0 20px;
+      text-align: center;
+    }
+
+    .consulting-categories h2 {
+      color: #004080;
+      margin-bottom: 30px;
+      font-size: 2em;
+    }
+
+    .category-grid {
+      display: flex;
+      gap: 30px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .category-card {
+      background: white;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      max-width: 350px;
+      flex: 1 1 300px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .category-image {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 5px;
+      margin-bottom: 15px;
+    }
+
+    .category-card h3 {
+      color: #004080;
+      margin-bottom: 12px;
+    }
+
+    .category-card p {
+      font-size: 14px;
+      color: #555;
+      flex-grow: 1;
+    }
+
+    /* ============================
+       Contact Section
+       ============================ */
+    .contact {
+      max-width: 600px;
+      margin: 40px auto 60px;
+      padding: 30px 20px;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .contact h2 {
+      color: #004080;
+      margin-bottom: 25px;
+      font-size: 2em;
+    }
+
+     /* Footer */
+    footer {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 60px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    form input,
+    form textarea {
+      padding: 12px;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      resize: vertical;
+      font-family: inherit;
+    }
+
+    form input:focus,
+    form textarea:focus {
+      border-color: #004080;
+      outline: none;
+      box-shadow: 0 0 5px rgba(0, 64, 128, 0.5);
+    }
+
+    form button {
+      padding: 15px;
+      background-color: #004080;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      font-size: 16px;
+    }
+
+    form button:hover,
+    form button:focus {
+      background-color: #003060;
+      outline: none;
+    }
+
+    /* Basic body styling */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-content">
+      <!-- Replace src with your actual logo image relative path -->
+      <img src="logo.png" alt="Cmamba Consulting Logo" class="logo" />
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="Fleet Services.html">Fleet Services</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="banner">
+    <div class="banner-content">
+      <h1>Welcome to Cmamba Consulting</h1>
+      <p>Your trusted partner for business, engineering, and accounting solutions.</p>
+      <a href="#contact" class="banner-button">Get in Touch</a>
+    </div>
+  </section>
+
+  <section class="consulting-categories">
+    <h2>Our Consulting Services</h2>
+    <div class="category-grid">
+      <div class="category-card">
+        <img src="business.jpg" alt="Business Consulting" class="category-image" />
+        <h3>Business</h3>
+        <p>We help organizations grow with expert business strategy, operations optimization, and market analysis.</p>
+        <a href="services.html#business" class="read-more">Learn More</a>
+      </div>
+      <div class="category-card">
+        <img src="engineering.jpg" alt="Engineering Consulting" class="category-image" />
+        <h3>Engineering</h3>
+        <p>From infrastructure to renewable energy, our engineers provide technical guidance for sustainable solutions.</p>
+        <a href="services.html#engineering" class="read-more">Learn More</a>
+      </div>
+      <div class="category-card">
+        <img src="accounting.jpg" alt="Accounting Consulting" class="category-image" />
+        <h3>Accounting</h3>
+        <p>Stay compliant and confident with our tax planning, audits, and financial reporting services.</p>
+      <a href="services.html#accounting" class="read-more">Learn More</a>
+      </div>
+      <div class="category-card">
+      <img src="uber11.jpg" alt="Uber Bolt Fleet Services">
+      <h3>Uber/Bolt Fleet Services</h3>
+      <p>
+        We offer comprehensive fleet management solutions for Uber and Bolt. Our rent-to-own model gives vehicle investors a hassle-free way to earn consistent income, while drivers benefit from fully compliant, professionally managed vehicles.
+      </p>
+      <a href="Fleet Services.html" class="read-more">Learn More</a>
+    </div>
+    </div>
+  </section>
+
+  <!-- BEGIN Contact Section -->
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <form action="#" method="post">
+      <input type="text" name="name" placeholder="Your Name" required autocomplete="name" />
+      <input type="email" name="email" placeholder="Your Email" required autocomplete="email" />
+      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+  <!-- END Contact Section -->
+
+   <footer>
+    <p>&copy; 2025 Cmamba Consulting. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

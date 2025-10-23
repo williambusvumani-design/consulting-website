@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cmamba Consulting - About Us</title>
+  <style>
+    /* Base and reset */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      background-color: #004080;
+      padding: 20px 40px;
+    }
+
+    .header-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: nowrap;
+    }
+
+    .logo {
+      height: 60px;
+      width: auto;
+    }
+
+    nav ul.nav-menu {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul.nav-menu li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 16px;
+      padding: 5px 10px;
+      transition: color 0.3s ease, border-bottom 0.3s ease;
+      border-bottom: 2px solid transparent;
+    }
+
+    nav ul.nav-menu li a:hover,
+    nav ul.nav-menu li a:focus {
+      border-bottom-color: white;
+      color: #cce6ff;
+      outline: none;
+    }
+
+     /* Banner */
+    .banner {
+      width: 100%;
+      height: 340px;
+      background-image: url('banner.jpg');
+      /* Replace with your actual banner image path e.g. 'images/about-banner.jpg' */
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      color: white;
+      text-align: center;
+    }
+    .banner::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background-color: rgba(0, 64, 128, 0.6); /* blue overlay */
+      z-index: 1;
+    }
+    .banner-content {
+      position: relative;
+      z-index: 2;
+      max-width: 800px;
+      padding: 20px;
+    }
+    .banner h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+      line-height: 1.1;
+    }
+    .banner p {
+      font-size: 1.25em;
+      margin-bottom: 0;
+    }
+
+    /* Page title */
+    .page-title {
+      max-width: 1200px;
+      margin: 40px auto 30px;
+      padding: 0 20px;
+      text-align: center;
+    }
+
+    .page-title h1 {
+      color: #004080;
+      font-size: 2.5em;
+    }
+
+    /* About content */
+    .about-section {
+      max-width: 900px;
+      margin: 0 auto 50px;
+      padding: 0 20px;
+      color: #444;
+    }
+
+    .about-section h2 {
+      color: #004080;
+      margin-bottom: 15px;
+      font-size: 1.8em;
+      border-bottom: 3px solid #004080;
+      padding-bottom: 8px;
+    }
+
+    .about-section p {
+      font-size: 1.1em;
+      margin-bottom: 25px;
+      line-height: 1.6;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 60px;
+    }
+
+    /* Responsive tweaks */
+    @media(max-width: 768px) {
+      nav ul.nav-menu {
+        flex-direction: column;
+        gap: 15px;
+        width: 100%;
+      }
+      nav ul.nav-menu li a {
+        padding: 10px 0;
+        font-size: 18px;
+      }
+      .page-title h1 {
+        font-size: 2em;
+      }
+      .about-section {
+        max-width: 95%;
+        margin: 20px auto;
+        padding: 0 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-content">
+      <img src="logo.png" alt="Cmamba Consulting Logo" class="logo" />
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="Fleet Services.html">Fleet Services</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Banner Section -->
+  <section class="banner">
+    <div class="banner-content">
+      <h1>About Us</h1>
+      <p>Empowering businesses with strategic expertise, engineering excellence, and financial integrity.</p>
+    </div>
+  </section>
+
+  <!-- Hide page-title because banner displays h1
+  <section class="page-title">
+    <h1>About Us</h1>
+  </section>
+  -->
+
+<!-- About Us Content with Full-Height Image on the Left -->
+<section style="display: flex; align-items: stretch; gap: 2rem; padding: 2rem; max-width: 1200px; margin: auto;">
+  <!-- Image on the left -->
+  <div style="flex: 1; min-width: 300px; height: auto;">
+    <img 
+      src="About Us.png" 
+      alt="Our Consulting Team" 
+      style="width: 100%; height: 100%; object-fit: cover; border-radius: 12px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);" 
+    />
+  </div>
+
+  <!-- Text content on the right -->
+  <div style="flex: 2; min-width: 300px;">
+    <section class="about-section" aria-labelledby="background-section">
+      <h2 id="background-section">Our Background</h2>
+      <p>
+        Cmamba Consulting Company was founded with a commitment to delivering expert, innovative, and tailored consulting services that empower businesses to thrive. Our founders bring a wealth of experience in business strategy, engineering solutions, and accounting expertise.
+        Over the years, Cmamba Consulting has evolved by partnering with diverse clients, overcoming complex challenges, and driving sustainable growth across various industries. Our multidisciplinary approach allows us to provide integrated solutions that address both operational efficiency and strategic goals.
+      </p>
+    </section>
+
+    <section class="about-section" aria-labelledby="vision-section">
+      <h2 id="vision-section">Our Vision</h2>
+      <p>
+        To be a leading consulting firm recognized for transforming businesses through innovative strategies, engineering excellence, and financial acumen—helping clients achieve lasting success in an ever-changing global market.
+      </p>
+    </section>
+
+    <section class="about-section" aria-labelledby="mission-section">
+      <h2 id="mission-section">Our Mission</h2>
+      <p>
+        At Cmamba Consulting, our mission is to empower organizations by delivering high-quality consulting services that optimize business processes, engineer innovative solutions, and ensure financial integrity. We are dedicated to building lasting partnerships based on trust, integrity, and measurable results that drive our clients forward.
+      </p>
+    </section>
+  </div>
+</section>
+
+  <footer>
+    <p>&copy; 2025 Cmamba Consulting. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
